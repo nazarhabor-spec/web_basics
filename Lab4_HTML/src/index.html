@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота №4 — Габор Назар</title>
+</head>
+<body>
+
+    <h1>Моя перша HTML-форма</h1>
+
+    <form action="https://httpbin.org" method="POST">
+        <p>
+            <label for="name-input">Ім'я:</label>
+            <input type="text" id="name-input" name="user_name" required>
+        </p>
+
+        <p>
+            <label>
+                Дата народження:
+                <input type="date" name="user_birthdate">
+            </label>
+        </p>
+
+        <p>
+            <label for="email-input">Імейл:</label>
+            <input type="email" id="email-input" name="user_email" required>
+        </p>
+
+        <p>
+            <label for="message-input">Повідомлення:</label>
+            <textarea id="message-input" name="user_message" rows="3" cols="25"></textarea>
+        </p>
+
+        <p>
+            <strong>Ваші улюблені напої?</strong><br>
+            <label><input type="checkbox" name="drinks" value="coffee"> Кава</label><br>
+            <label><input type="checkbox" name="drinks" value="tea"> Чай</label><br>
+            <label><input type="checkbox" name="drinks" value="juice"> Сік</label><br>
+            <label><input type="checkbox" name="drinks" value="water"> Вода</label>
+        </p>
+
+        <p>
+            <strong>Моя національність:</strong><br>
+            <label><input type="radio" name="nationality" value="ukrainian" checked> Українець / Українка</label><br>
+            <label><input type="radio" name="nationality" value="polish"> Поляк / Полька</label><br>
+            <label><input type="radio" name="nationality" value="other"> Інша</label>
+        </p>
+
+        <p>
+            <button type="submit">Надіслати</button>
+            <button type="reset">Очистити</button>
+        </p>
+    </form>
+
+    <hr>
+
+
+<picture>
+    <source media="(max-width: 467px)" srcset="https://fastly.picsum.photos/id/15/2500/1667.jpg?hmac=Lv03D1Y3AsZ9L2tMMC1KQZekBVaQSDc1waqJ54IHvo4">
+    <img src="https://fastly.picsum.photos/id/19/2500/1667.jpg?hmac=7epGozH4QjToGaBf_xb2HbFTXoV5o8n_cYzB7I4lt6g" alt="Адаптивне зображення" width="100%">
+</picture>
+
+
+
+</body>
+</html>
